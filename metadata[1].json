@@ -1,0 +1,7 @@
+{
+  "name": "ArchIntelli: Architecture of Intelligence Hub",
+  "description": "A high-end educational and interactive platform for mastering Spec-Driven AI Development and the Nine Pillars of AI-Native Engineering.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
